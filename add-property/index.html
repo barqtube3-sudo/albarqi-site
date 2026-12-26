@@ -81,7 +81,7 @@ catch(e){$('map').hidden=true;$('gps').hidden=true;say.textContent='تعذر ع�
 $('gps').onclick=function(){if(!navigator.geolocation){say.textContent='جهازك لا يدعم تحديد الموقع. المس المكان على الخريطة.';return}say.textContent='يحدد موقعك…';navigator.geolocation.getCurrentPosition(function(p){set(L.latLng(p.coords.latitude,p.coords.longitude),17)},function(){say.textContent='تعذر تحديد موقعك. المس المكان على الخريطة.'},{enableHighAccuracy:true,timeout:12000})};
 next.onclick=function(){var q='location='+encodeURIComponent(loc)+'&source=barqiestate.com';$('alt').href='https://tally.so/r/PR0q91?'+q;var f=document.createElement('iframe');f.title='نموذج بيانات العقار';f.setAttribute('data-tally-src','https://tally.so/embed/PR0q91?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&'+q);$('hold').replaceChildren(f);
  $('loc').hidden=true;$('frm').hidden=false;$('fh').focus();window.scrollTo(0,0);var go=function(){if(window.Tally)window.Tally.loadEmbeds();else f.src=f.getAttribute('data-tally-src')};var s=document.createElement('script');s.src='https://tally.so/widgets/embed.js';s.onload=go;s.onerror=go;document.body.appendChild(s)};
-window.addEventListener('message',function(e){if(e.origin==='https://tally.so'&&typeof e.data==='string'&&e.data.indexOf('Tally.FormSubmitted')>-1&&window.gtag)gtag('event','generate_lead',{form:'add_property'})});
+window.addEventListener('message',function(e){if(e.origin==='https://tally.so'&&typeof e.data==='string'&&e.data.indexOf('Tally.FormSubmitted')>-1){var f=document.querySelector('#hold iframe');if(f)f.style.minHeight='220px';$('fh').hidden=true;document.querySelector('.alt').hidden=true;window.scrollTo(0,0);if(window.gtag)gtag('event','generate_lead',{form:'add_property'})}});
 })();
 </script>
 </body>
