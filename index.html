@@ -130,7 +130,10 @@ nav.links a:hover{background-size:100% 2px}
 .card .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:600 17px "Readex Pro",sans-serif}
 .card h3{font-size:21px;margin-top:16px}
 .card p{margin-top:8px;color:var(--muted)}
-@media (max-width:700px){.cards{grid-template-columns:1fr}}
+.listing{margin-top:40px;padding-top:32px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap}
+.listing p{max-width:34em;font-size:19px;font-weight:600;line-height:1.6}
+.listing .btn{flex:0 0 auto}
+@media (max-width:700px){.cards{grid-template-columns:1fr}.listing{flex-direction:column;align-items:stretch}}
 </style>
 <section id="services" class="screen">
   <div class="wrap">
@@ -143,6 +146,10 @@ nav.links a:hover{background-size:100% 2px}
       <article class="card"><span class="n">٢</span><h3>يصوّر عقارك ويسوّقه بفيديو</h3><p>أنتج فيديو عمودياً للعقار وأنشره على إنستغرام وتيك توك ويوتيوب شورتس ليصل إلى جمهور أوسع.</p></article>
       <article class="card"><span class="n">٣</span><h3>يفاوض المشتري أو المستأجر نيابةً عنك</h3><p>أستقبل الاستفسارات وأفرز الجادّ منها، وأتفاوض على السعر والشروط حتى تصل إلى اتفاق واضح.</p></article>
       <article class="card"><span class="n">٤</span><h3>يتابع الصفقة حتى الإغلاق</h3><p>أرتّب المعاينات والمستندات والتواصل بين الطرفين إلى أن تكتمل الصفقة.</p></article>
+    </div>
+    <div class="listing">
+      <p>هل لديك عقار تريد بيعه أو تأجيره؟ عبّئ بياناته في نموذج قصير وأتواصل معك.</p>
+      <a class="btn main" href="/add-property/">اعرض عقارك</a>
     </div>
   </div>
 </section>
