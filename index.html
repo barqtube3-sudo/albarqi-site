@@ -17,17 +17,17 @@
 <meta property="og:description" content="وسيط عقاري مرخّص في جدة: تسعير، تسويق بالفيديو، وتفاوض حتى الإغلاق.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
-<meta name="theme-color" content="#F4EAD8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239C5B1F'/%3E%3Cpath d='M16 6l9 8v12H7V14z' fill='%23F4EAD8'/%3E%3Crect x='13' y='18' width='6' height='8' fill='%239C5B1F'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#25294A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23464B71'/%3E%3Cpath d='M16 6l9 8v12H7V14z' fill='%237CD5C7'/%3E%3Crect x='13' y='18' width='6' height='8' fill='%23464B71'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F4EAD8;--surface:#FBF5E9;--ink:#2A1E14;--muted:#6B5744;--accent:#9C5B1F;--accent-ink:#FFF8EC;--line:#DCC9A6;--dark:#2A1E14;--r:14px}
+:root{--bg:#F2F2ED;--surface:#FFFFFF;--ink:#25294A;--muted:#565B7E;--accent:#0D7699;--accent-ink:#FFFFFF;--line:#CDD5D8;--dark:#25294A;--indigo:#464B71;--teal:#7CD5C7;--r:12px}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;font-size:17px;line-height:1.7;color:var(--ink);background:var(--bg)}
-h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.3}
+h1,h2,h3{font-weight:700;text-wrap:balance;font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.3}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -39,24 +39,27 @@ h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:
 .skip:focus{top:12px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{width:min(1120px,100% - 48px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:600 17px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:2px solid var(--accent);transition:transform .15s,background .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:10px;font:600 17px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:2px solid var(--accent);transition:transform .15s,background .15s,color .15s}
 .btn.main{background:var(--accent);color:var(--accent-ink)}
-.btn.main:hover{background:#7F4713;border-color:#7F4713;transform:translateY(-2px)}
+.btn.main:hover{background:#0A5F7C;border-color:#0A5F7C;transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--accent)}
 .btn.ghost:hover{background:var(--accent);color:var(--accent-ink);transform:translateY(-2px)}
 .btn:active{transform:translateY(0)}
-header.top{position:sticky;top:0;z-index:50;background:rgba(244,234,216,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{font:700 19px "Readex Pro",sans-serif;color:var(--ink);text-decoration:none;line-height:1.2}
+header.top{position:sticky;top:0;z-index:50;background:var(--dark);color:#F2F2ED;border-bottom:3px solid var(--teal)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{font:700 19px "IBM Plex Sans Arabic",sans-serif;color:inherit;text-decoration:none;line-height:1.35;display:flex;align-items:center;gap:10px}
+.brand img{width:43px;height:46px}
 nav.links{display:flex;gap:26px}
-nav.links a{color:var(--ink);text-decoration:none;font-weight:500;background:linear-gradient(var(--accent),var(--accent)) no-repeat 100% 100%/0 2px;transition:background-size .25s;padding-block:4px}
+nav.links a{color:#F2F2ED;text-decoration:none;font-weight:500;background:linear-gradient(var(--teal),var(--teal)) no-repeat 100% 100%/0 2px;transition:background-size .25s;padding-block:4px}
 nav.links a:hover{background-size:100% 2px}
-.top .btn{min-height:42px;padding:0 20px;font-size:16px}
-.screen{min-height:calc(100svh - 68px);display:flex;align-items:center;padding-block:64px}
+.top a:focus-visible,#process :focus-visible,footer :focus-visible{outline-color:var(--teal)}
+section{scroll-margin-top:76px}
+.top .btn{min-height:44px;padding:0 20px;font-size:16px}
+.screen{min-height:calc(100svh - 75px);display:flex;align-items:center;padding-block:64px}
 </style>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">البارقي للوساطة<br>والتسويق العقاري</a>
+    <a class="brand" href="#top"><img src="/assets/logo-light.webp" alt="" width="43" height="46"><span>البارقي للوساطة<br>والتسويق العقاري</span></a>
     <nav class="links" aria-label="التنقل الرئيسي">
       <a href="#services">الخدمات</a>
       <a href="#process">طريقة العمل</a>
@@ -96,24 +99,24 @@ nav.links a:hover{background-size:100% 2px}
     <div class="art">
       <svg viewBox="0 0 400 480" role="img" aria-label="رسم لواجهة بيت حجازي قديم بالروشان الخشبي">
         <defs>
-          <pattern id="lat" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0L12 12M12 0L0 12" stroke="#5B3A1E" stroke-width="1.2"/></pattern>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2D9A8"/><stop offset="1" stop-color="#F8EBD0"/></linearGradient>
+          <pattern id="lat" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0L12 12M12 0L0 12" stroke="#25294A" stroke-width="1.2"/></pattern>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CD5C7"/><stop offset="1" stop-color="#DDF3EF"/></linearGradient>
         </defs>
         <rect width="400" height="480" fill="url(#sky)"/>
-        <circle cx="318" cy="84" r="34" fill="#E9B766"/>
-        <rect x="52" y="60" width="296" height="380" fill="#E0C79B"/>
-        <g stroke="#C9AE80" stroke-width="2"><path d="M52 140h296M52 220h296M52 300h296M52 380h296"/></g>
+        <circle cx="318" cy="84" r="34" fill="#F2F2ED"/>
+        <rect x="52" y="60" width="296" height="380" fill="#4FA9B8"/>
+        <g stroke="#3C93A6" stroke-width="2"><path d="M52 140h296M52 220h296M52 300h296M52 380h296"/></g>
         <g>
-          <rect x="76" y="82" width="104" height="104" fill="#7A4A22"/><rect x="86" y="94" width="84" height="82" fill="#C98F4F"/><rect x="86" y="94" width="84" height="82" fill="url(#lat)"/>
-          <rect x="220" y="82" width="104" height="104" fill="#7A4A22"/><rect x="230" y="94" width="84" height="82" fill="#C98F4F"/><rect x="230" y="94" width="84" height="82" fill="url(#lat)"/>
-          <rect x="70" y="72" width="116" height="14" fill="#5B3A1E"/><rect x="214" y="72" width="116" height="14" fill="#5B3A1E"/>
-          <rect x="76" y="232" width="104" height="104" fill="#7A4A22"/><rect x="86" y="244" width="84" height="82" fill="#C98F4F"/><rect x="86" y="244" width="84" height="82" fill="url(#lat)"/>
-          <rect x="220" y="232" width="104" height="104" fill="#7A4A22"/><rect x="230" y="244" width="84" height="82" fill="#C98F4F"/><rect x="230" y="244" width="84" height="82" fill="url(#lat)"/>
-          <rect x="70" y="222" width="116" height="14" fill="#5B3A1E"/><rect x="214" y="222" width="116" height="14" fill="#5B3A1E"/>
+          <rect x="76" y="82" width="104" height="104" fill="#353B63"/><rect x="86" y="94" width="84" height="82" fill="#118AB2"/><rect x="86" y="94" width="84" height="82" fill="url(#lat)"/>
+          <rect x="220" y="82" width="104" height="104" fill="#353B63"/><rect x="230" y="94" width="84" height="82" fill="#118AB2"/><rect x="230" y="94" width="84" height="82" fill="url(#lat)"/>
+          <rect x="70" y="72" width="116" height="14" fill="#25294A"/><rect x="214" y="72" width="116" height="14" fill="#25294A"/>
+          <rect x="76" y="232" width="104" height="104" fill="#353B63"/><rect x="86" y="244" width="84" height="82" fill="#118AB2"/><rect x="86" y="244" width="84" height="82" fill="url(#lat)"/>
+          <rect x="220" y="232" width="104" height="104" fill="#353B63"/><rect x="230" y="244" width="84" height="82" fill="#118AB2"/><rect x="230" y="244" width="84" height="82" fill="url(#lat)"/>
+          <rect x="70" y="222" width="116" height="14" fill="#25294A"/><rect x="214" y="222" width="116" height="14" fill="#25294A"/>
         </g>
-        <path d="M160 440V368a40 40 0 0 1 80 0v72z" fill="#5B3A1E"/>
-        <path d="M172 440V372a28 28 0 0 1 56 0v68z" fill="#8A5A2B"/>
-        <rect x="0" y="440" width="400" height="40" fill="#CDB07F"/>
+        <path d="M160 440V368a40 40 0 0 1 80 0v72z" fill="#25294A"/>
+        <path d="M172 440V372a28 28 0 0 1 56 0v68z" fill="#464B71"/>
+        <rect x="0" y="440" width="400" height="40" fill="#25294A"/>
       </svg>
     </div>
   </div>
@@ -126,8 +129,8 @@ nav.links a:hover{background-size:100% 2px}
 .head p{margin-top:12px;color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(42,30,20,.08)}
-.card .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:600 17px "Readex Pro",sans-serif}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(37,41,74,.1)}
+.card .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:600 17px "IBM Plex Sans Arabic",sans-serif}
 .card h3{font-size:21px;margin-top:16px}
 .card p{margin-top:8px;color:var(--muted)}
 .listing{margin-top:40px;padding-top:32px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap}
@@ -155,13 +158,13 @@ nav.links a:hover{background-size:100% 2px}
 </section>
 
 <style>
-#process{background:var(--dark);color:#F4EAD8}
-#process .head p{color:#CDB89A}
+#process{background:var(--indigo);color:#F2F2ED}
+#process .head p{color:#DDE1F0}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none;padding:0;counter-reset:s}
-.steps li{border-top:2px solid var(--accent);padding-top:20px;counter-increment:s}
-.steps li::before{content:counter(s,arabic-indic);display:block;font:700 46px "Readex Pro",sans-serif;color:#E2A862;line-height:1}
+.steps li{border-top:2px solid var(--teal);padding-top:20px;counter-increment:s}
+.steps li::before{content:counter(s,arabic-indic);display:block;font:700 46px "IBM Plex Sans Arabic",sans-serif;color:var(--teal);line-height:1}
 .steps h3{font-size:20px;margin-top:14px}
-.steps p{margin-top:8px;color:#CDB89A;font-size:16px}
+.steps p{margin-top:8px;color:#DDE1F0;font-size:16px}
 @media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
@@ -186,7 +189,7 @@ nav.links a:hover{background-size:100% 2px}
 .panel h3{font-size:22px}
 .panel dl{margin-top:18px;display:grid;gap:14px}
 .panel dt{font-size:15px;color:var(--muted)}
-.panel dd{font:600 20px "Readex Pro",sans-serif}
+.panel dd{font:600 20px "IBM Plex Sans Arabic",sans-serif}
 .districts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
 .districts li{padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:500}
 @media (max-width:860px){.two{grid-template-columns:1fr;gap:32px}}
@@ -220,7 +223,7 @@ nav.links a:hover{background-size:100% 2px}
 #contact h2{font-size:clamp(28px,3.6vw,42px)}
 #contact p{margin-top:14px;color:var(--muted)}
 #contact .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
-.num{margin-top:22px;font:600 22px "Readex Pro",sans-serif;direction:ltr}
+.num{margin-top:22px;font:600 22px "IBM Plex Sans Arabic",sans-serif;direction:ltr}
 .social{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px;padding:0;list-style:none}
 .social a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:500;transition:transform .15s,border-color .15s}
 .social a:hover{transform:translateY(-2px);border-color:var(--accent)}
@@ -249,11 +252,11 @@ nav.links a:hover{background-size:100% 2px}
 </main>
 
 <style>
-footer{background:var(--dark);color:#CDB89A;padding-block:28px;font-size:15px}
+footer{background:var(--dark);color:#DDE1F0;padding-block:28px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .bar{display:none}
 @media (max-width:700px){
-  .bar{display:block;position:fixed;inset-inline:0;bottom:0;padding:10px 16px;background:rgba(244,234,216,.97);border-top:1px solid var(--line);z-index:60}
+  .bar{display:block;position:fixed;inset-inline:0;bottom:0;padding:10px 16px;background:#F2F2EDF7;border-top:1px solid var(--line);z-index:60}
   .bar .btn{width:100%}
   body{padding-bottom:72px}
   .top .btn{display:none}
