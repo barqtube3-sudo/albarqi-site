@@ -1,0 +1,2 @@
+# Keep the editable source out of the public site
+RedirectMatch 404 ^/site-src(/|$)
